@@ -1,0 +1,12 @@
+Challenges
+Users
+BasketItems
+Products
+Feedbacks
+SecurityQuestions
+Complaints
+Recycles
+Quantitys
+Cards
+Deliverys
+Orders
